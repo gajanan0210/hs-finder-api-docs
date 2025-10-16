@@ -1,4 +1,4 @@
-# HS Code Finder API Documentation
+# HS Code Finder API Documentation - helpfull for skip middle steps that not need to show
 
 ## Overview
 
